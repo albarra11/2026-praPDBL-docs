@@ -6,6 +6,7 @@ Pengguna dapat membuat pengajuan peminjaman ruangan, melihat riwayat peminjaman,
 
 ## Features
 - Create peminjaman ruangan
+- Validasi bentrok jadwal
 - List riwayat peminjaman
 - Search & filter (keyword + status)
 - Detail peminjaman
